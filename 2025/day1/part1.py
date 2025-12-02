@@ -5,9 +5,11 @@ def main():
     circle = 100
     with open("input") as input:
         for line in input:
-            count = int(line[1:].strip())
+            line = line.strip() 
+            direction = line[0]
+            count = int(line[1:])
 
-            if line[0] == "L":
+            if direction == "L":
                 count = -1 * count
 
             position = (position + count) % circle
