@@ -1,8 +1,9 @@
-add_executable(part1 part1.cpp)
-add_executable(part2 part2.cpp)
+project(day1 LANGUAGES CXX)
+add_executable(${PROJECT_NAME}_part1 part1.cpp)
+add_executable(${PROJECT_NAME}_part2 part2.cpp)
 
 configure_file(
-    ${CMAKE_SOURCE_DIR}/day1/input
-    ${CMAKE_BINARY_DIR}/day1/input
+    ${CMAKE_SOURCE_DIR}/${PROJECT_NAME}/input
+    ${CMAKE_BINARY_DIR}/${PROJECT_NAME}/input
     COPYONLY
 )
