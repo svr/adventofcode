@@ -17,15 +17,15 @@ int main() {
     }
 
     std::string line;
-    int row = 0;
+    int row_num = 0;
 
     while (std::getline(input, line)) {
         for (size_t col = 0; col < line.size(); ++col) {
             if (line[col] == '#') {
-                rows_group[row].insert(col);
+                rows_group[row_num].insert(col);
             }
         }
-        ++row;
+        ++row_num;
     }
 
     for (const auto& [row, cols] : rows_group) {

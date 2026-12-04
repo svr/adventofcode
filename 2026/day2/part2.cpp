@@ -30,7 +30,7 @@ int main() {
         }
     );
 
-    const int distance = get_distance(program, pattern);
+    const auto distance = get_distance(program, pattern);
 
     std::cout << distance << '\n';
 

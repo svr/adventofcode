@@ -4,11 +4,11 @@
 size_t get_distance(const std::string& program, const std::string& pattern) {
     std::unordered_map<char, size_t> positions;
 
-    for(auto i = 0; i < pattern.size(); ++i) {
+    for(size_t i = 0; i < pattern.size(); ++i) {
         positions[pattern[i]] = i;
     }
 
-    const int n = static_cast<int>(pattern.size());
+    const size_t n = pattern.size();
 
     size_t distance = 0;
     char current_char = 'r';
